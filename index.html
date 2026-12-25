@@ -1,116 +1,79 @@
-<!DOCTYPE html>
-<html lang="zh-TW">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>酸種麵包配方計算器 Sourdough Recipe Calculator</title>
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <!-- FontAwesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-  <!-- Google Fonts Inter -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  
-  <style>
-    body {
-      font-family: 'Inter', sans-serif;
-    }
-    /* Dynamic rustic background setup */
-    .hero-bg {
-      background-image: linear-gradient(to bottom, rgba(15, 10, 5, 0.75), rgba(30, 20, 10, 0.88)),
-                        url('https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=1920&auto=format&fit=crop');
-      background-size: cover;
-      background-position: center;
-      background-attachment: fixed;
-    }
-    /* Accent custom scrollbars for inputs */
-    input[type=range]::-webkit-slider-thumb {
-      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
-    }
-  </style>
-</head>
-<body class="hero-bg min-h-screen text-stone-800 antialiased p-3 sm:p-6 md:p-10 flex flex-col items-center">
+<!--Blogspot / Blogger Post Embed Widget-->
+<!--Dependencies for Blogger Post-->
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"></link>
+<link href="https://fonts.googleapis.com" rel="preconnect"></link>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"></link>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"></link>
 
-  <!-- Main Container -->
-  <main class="w-full max-w-4xl bg-stone-50/95 backdrop-blur-md shadow-2xl rounded-3xl border border-amber-900/20 overflow-hidden">
-    
-    <!-- Top Header Bar with Language Switcher -->
-    <header class="bg-gradient-to-r from-amber-950 via-warmwood to-amber-900 text-amber-50 p-6 md:p-8 relative">
+<style>
+  .blogspot-sourdough-widget {
+    font-family: 'Inter', sans-serif;
+  }
+  .blogspot-sourdough-widget .hero-bg {
+    background-image: linear-gradient(to bottom, rgba(15, 10, 5, 0.75), rgba(30, 20, 10, 0.88)),
+                      url('https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=1920&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+  }
+</style>
+
+<!--Main Blogspot Widget Container-->
+<div class="blogspot-sourdough-widget my-6 w-full max-w-4xl mx-auto text-stone-800 antialiased">
+
+  <main class="w-full bg-stone-50/95 backdrop-blur-md shadow-2xl rounded-3xl border border-amber-900/20 overflow-hidden hero-bg">
+
+    <!--Top Header Bar with Language Switcher-->
+    <header class="bg-gradient-to-r from-amber-950 via-amber-900 to-amber-950 text-amber-50 p-6 md:p-8 relative">
       <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
-        <div>
-          <span class="inline-block px-3 py-1 bg-amber-800/60 text-amber-200 text-xs font-bold tracking-widest uppercase rounded-full mb-2 border border-amber-700/50" data-i18n="appSubtitleHeader">
-            ARTISAN BREAD UTILITY
-          </span>
-          <h1 class="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight flex items-center gap-3">
-            <i class="fa-solid fa-wheat-awn text-amber-400"></i>
-            <span data-i18n="appTitle">酸種麵包配方計算器</span>
-          </h1>
+        <div><h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight flex items-center gap-3 text-white"><span data-i18n="appTitle">酸種包配方計算器&nbsp;<br /></span>Sourdough Receipe Calculator</h1><!--more--><div><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2w-OfIT_20jZqWXSnSTPYyQ-50JzSnDvG3rQ_j3YW7BjmZgeedoYJ8SznGAkjNMyrT0uVvfQ0kEK0lXjgtJTL0cZgAk0ellc2kCCXh15PhpWm9LM6R5r0LJ-9vSjhsd7sM2olMT2HBV34dkgvuI3C8u3QbO_WO6T_k35mqW9Izw9-gxhrJiBVy9OgAYo/s1152/Gemini_Generated_Image_uyzeyfuyzeyfuyze.jpeg" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="864" data-original-width="1152" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2w-OfIT_20jZqWXSnSTPYyQ-50JzSnDvG3rQ_j3YW7BjmZgeedoYJ8SznGAkjNMyrT0uVvfQ0kEK0lXjgtJTL0cZgAk0ellc2kCCXh15PhpWm9LM6R5r0LJ-9vSjhsd7sM2olMT2HBV34dkgvuI3C8u3QbO_WO6T_k35mqW9Izw9-gxhrJiBVy9OgAYo/s320/Gemini_Generated_Image_uyzeyfuyzeyfuyze.jpeg" width="320" /></a></div><br /><span data-i18n="appTitle"><br /></span></div>
           <p class="text-amber-200/80 text-xs sm:text-sm mt-1 font-medium" data-i18n="appSubtitle">
             黃金比例 • 精準水份 • 烘焙質感提升
           </p>
         </div>
 
-        <!-- Language Selector -->
+        <!--Language Selector-->
         <div class="flex items-center bg-amber-950/80 border border-amber-700/60 p-1.5 rounded-xl text-xs font-bold shadow-inner">
-          <button id="langZhBtn" onclick="setLanguage('zh')" class="px-3 py-1 rounded-lg transition-all text-amber-100 bg-amber-700/80 shadow">
+          <button class="px-3 py-1 rounded-lg transition-all text-amber-100 bg-amber-700/80 shadow" id="langZhBtn" onclick="setLanguage('zh')" type="button">
             繁體中文
           </button>
-          <button id="langEnBtn" onclick="setLanguage('en')" class="px-3 py-1 rounded-lg transition-all text-amber-300/70 hover:text-amber-100">
+          <button class="px-3 py-1 rounded-lg transition-all text-amber-300/70 hover:text-amber-100" id="langEnBtn" onclick="setLanguage('en')" type="button">
             English
           </button>
         </div>
       </div>
     </header>
 
-    <div class="p-4 sm:p-6 md:p-8 space-y-8">
-      
-      <!-- Input Controls Card -->
+    <div class="p-4 sm:p-6 md:p-8 space-y-8 bg-stone-50/90">
+
+      <!--Input Controls Card-->
       <section class="bg-amber-100/40 rounded-2xl p-5 border border-amber-200/60 shadow-sm space-y-6">
-        
+
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-          
-          <!-- Flour Input & Slider -->
+
+          <!--Flour Input & Slider-->
           <div class="space-y-4">
-            <label for="flourInput" class="block font-bold text-warmwood text-base flex items-center justify-between">
+            <label class="block font-bold text-amber-950 text-base flex items-center justify-between">
               <span class="flex items-center gap-2">
                 <i class="fa-solid fa-bowl-rice text-amber-700"></i>
-                <span data-i18n="flourInputLabel">總麵粉量 (Total Flour)</span>
+                <span data-i18n="flourInputLabel">外加總麵粉量 (Added Flour Base)</span>
               </span>
               <span class="text-xs bg-amber-200 text-amber-900 px-2 py-0.5 rounded-full font-bold">100% Base</span>
             </label>
-            
-            <!-- Direct Input Box -->
+
+            <!--Direct Input Box-->
             <div class="relative">
-              <input 
-                type="number" 
-                id="flourInput" 
-                value="500" 
-                min="50" 
-                step="10" 
-                oninput="syncFlourFromInput()"
-                class="w-full bg-white border border-amber-300 text-amber-950 font-black text-2xl rounded-xl px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-amber-600 shadow-inner"
-              />
+              <input class="w-full bg-white border border-amber-300 text-amber-950 font-black text-2xl rounded-xl px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-amber-600 shadow-inner" id="flourInput" oninput="syncFlourFromInput()" type="number" value="500" />
               <span class="absolute right-4 top-1/2 -translate-y-1/2 font-extrabold text-stone-600 text-lg">g</span>
             </div>
 
-            <!-- Flour Preset Slider -->
+            <!--Flour Preset Slider-->
             <div class="space-y-1 pt-1">
               <div class="flex justify-between items-center text-xs font-bold text-amber-900">
                 <span data-i18n="flourSliderLabel">常見麵粉量選擇</span>
-                <span id="flourSliderDisplay" class="text-amber-700 font-extrabold">500g</span>
+                <span class="text-amber-700 font-extrabold" id="flourSliderDisplay">500g</span>
               </div>
-              <input 
-                type="range" 
-                id="flourSlider" 
-                min="0" 
-                max="9" 
-                step="1" 
-                value="3" 
-                oninput="syncFlourFromSlider(this.value)"
-                class="w-full h-2.5 bg-amber-200 rounded-lg appearance-none cursor-pointer accent-amber-800"
-              />
+              <input class="w-full h-2.5 bg-amber-200 rounded-lg appearance-none cursor-pointer accent-amber-800" id="flourSlider" max="9" oninput="syncFlourFromSlider(this.value)" type="range" value="3" />
               <div class="flex justify-between text-[10px] text-stone-600 font-semibold px-0.5">
                 <span>200g</span>
                 <span>500g</span>
@@ -118,62 +81,88 @@
                 <span>1500g</span>
               </div>
             </div>
+
+            <!--Starter Percentage Slider (20% to 50% in 5% steps)-->
+            <div class="bg-amber-200/40 p-3 rounded-xl border border-amber-300/60 space-y-2">
+              <div class="flex justify-between items-center text-xs font-bold text-amber-950">
+                <span class="flex items-center gap-1.5">
+                  <i class="fa-solid fa-seedling text-amber-700"></i>
+                  <span data-i18n="starterPctLabel">酸種佔麵粉比例 (Starter %)</span>
+                </span>
+                <span class="bg-amber-300 px-2.5 py-0.5 rounded-md font-extrabold text-amber-950" id="starterPctDisplay">
+                  25%
+                </span>
+              </div>
+              <input class="w-full h-2.5 bg-amber-200 rounded-lg appearance-none cursor-pointer accent-amber-800" id="starterPctSlider" max="6" oninput="calculateRecipe()" type="range" value="1" />
+              <div class="flex justify-between text-[10px] font-bold text-stone-600 px-0.5">
+                <span>20%</span>
+                <span>25%</span>
+                <span>30%</span>
+                <span>35%</span>
+                <span>40%</span>
+                <span>45%</span>
+                <span>50%</span>
+              </div>
+            </div>
+
           </div>
 
-          <!-- Hydration Slider & Texture Preference Slider -->
+          <!--Hydration Slider, Starter Ratio & Texture Preference Slider-->
           <div class="space-y-4 flex flex-col justify-between">
-            
-            <!-- Hydration Input -->
+
+            <!--Hydration Input-->
             <div class="space-y-2">
               <div class="flex justify-between items-center">
-                <label for="waterSlider" class="block font-bold text-warmwood text-base flex items-center gap-2">
+                <label class="block font-bold text-amber-950 text-base flex items-center gap-2">
                   <i class="fa-solid fa-droplet text-blue-600"></i>
                   <span data-i18n="hydrationLabel">水份比例 (Hydration)</span>
                 </label>
-                <span id="waterPercentDisplay" class="text-base font-extrabold text-blue-800 bg-blue-100 px-3 py-0.5 rounded-full border border-blue-200">
-                  65%
+                <span class="text-base font-extrabold text-blue-800 bg-blue-100 px-3 py-0.5 rounded-full border border-blue-200" id="waterPercentDisplay">
+                  70%
                 </span>
               </div>
-              
-              <input 
-                type="range" 
-                id="waterSlider" 
-                min="60" 
-                max="90" 
-                step="5" 
-                value="65" 
-                oninput="calculateRecipe()"
-                class="w-full h-3 bg-blue-100 rounded-lg appearance-none cursor-pointer accent-blue-700"
-              />
+
+              <input class="w-full h-3 bg-blue-100 rounded-lg appearance-none cursor-pointer accent-blue-700" id="waterSlider" max="90" oninput="calculateRecipe()" type="range" value="70" />
               <div class="flex justify-between text-xs text-stone-600 font-semibold px-1">
-                <span>60%</span>
-                <span>65% (推薦)</span>
-                <span>75%</span>
+                <span>50%</span>
+                <span>70% (推薦)</span>
+                <span>80%</span>
                 <span>90%</span>
               </div>
             </div>
 
-            <!-- Texture Slider Input (Crusty vs. Soft) -->
+            <!--Sourdough Starter Ratio Slider-->
+            <div class="bg-amber-200/40 p-3 rounded-xl border border-amber-300/60 space-y-2">
+              <div class="flex justify-between items-center text-xs font-bold text-amber-950">
+                <span class="flex items-center gap-1.5">
+                  <i class="fa-solid fa-flask text-amber-700"></i>
+                  <span data-i18n="starterRatioLabel">酸種水粉比 (Flour : Water)</span>
+                </span>
+                <span class="bg-amber-300 px-2 py-0.5 rounded-md font-extrabold text-amber-950" id="starterRatioDisplay">
+                  1:1
+                </span>
+              </div>
+              <input class="w-full h-2.5 bg-amber-200 rounded-lg appearance-none cursor-pointer accent-amber-800" id="starterRatioSlider" max="3" oninput="updateStarterRatioFromSlider(this.value)" type="range" value="0" />
+              <div class="flex justify-between text-[10px] font-bold text-stone-600 px-1">
+                <span>1:1</span>
+                <span>1:2</span>
+                <span>1:3</span>
+                <span>1:4</span>
+              </div>
+            </div>
+
+            <!--Texture Slider Input-->
             <div class="bg-amber-200/50 p-3.5 rounded-xl border border-amber-300/80 space-y-2">
               <div class="flex justify-between items-center">
-                <label for="textureSlider" class="block font-bold text-warmwood text-xs flex items-center gap-1.5">
+                <label class="block font-bold text-amber-950 text-xs flex items-center gap-1.5">
                   <i class="fa-solid fa-bread-slice text-amber-800"></i>
                   <span data-i18n="textureSliderLabel">麵包口感選擇 (Texture Preference)</span>
                 </label>
-                <span id="textureDisplay" class="text-xs font-bold text-amber-950 bg-amber-300 px-2.5 py-0.5 rounded-full shadow-sm" data-i18n="textureCrusty">
+                <span class="text-xs font-bold text-amber-950 bg-amber-300 px-2.5 py-0.5 rounded-full shadow-sm" data-i18n="textureCrusty" id="textureDisplay">
                   硬脆 (傳統歐包)
                 </span>
               </div>
-              <input 
-                type="range" 
-                id="textureSlider" 
-                min="0" 
-                max="1" 
-                step="1" 
-                value="0" 
-                oninput="updateTextureFromSlider(this.value)"
-                class="w-full h-2.5 bg-amber-300/80 rounded-lg appearance-none cursor-pointer accent-amber-900"
-              />
+              <input class="w-full h-2.5 bg-amber-300/80 rounded-lg appearance-none cursor-pointer accent-amber-900" id="textureSlider" max="1" oninput="updateTextureFromSlider(this.value)" type="range" value="0" />
               <div class="flex justify-between text-[11px] font-bold text-stone-700 px-1">
                 <span data-i18n="textureOptionCrusty">硬脆 (原味無油糖)</span>
                 <span data-i18n="textureOptionSoft">軟熟 (加糖油軟化)</span>
@@ -186,7 +175,7 @@
 
       </section>
 
-      <!-- Recipe Ingredients Breakdown Table -->
+      <!--Recipe Ingredients Breakdown Table-->
       <section class="space-y-4">
         <div class="flex justify-between items-center border-b border-stone-200 pb-2">
           <h2 class="text-xl font-bold text-stone-900 flex items-center gap-2">
@@ -208,18 +197,18 @@
               </tr>
             </thead>
             <tbody class="divide-y divide-stone-100 text-sm font-medium">
-              <!-- Sourdough Starter -->
               <tr class="hover:bg-amber-50/50 transition-colors">
                 <td class="p-3 sm:p-4 flex items-center gap-2">
                   <span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span>
                   <span data-i18n="ingStarter">酸種酵母 (Sourdough Starter)</span>
                 </td>
-                <td class="p-3 sm:p-4 text-center font-semibold text-stone-600">25.0%</td>
+                <td class="p-3 sm:p-4 text-center font-semibold text-stone-600">
+                  <span id="starterTablePercent">25.0%</span>
+                </td>
                 <td class="p-3 sm:p-4 text-right font-black text-amber-950 text-base">
                   <span id="starterGrams">0</span> g
                 </td>
               </tr>
-              <!-- Bread Flour -->
               <tr class="hover:bg-amber-50/50 transition-colors">
                 <td class="p-3 sm:p-4">
                   <div class="flex items-center gap-2">
@@ -232,7 +221,6 @@
                   <span id="breadFlourGrams">0</span> g
                 </td>
               </tr>
-              <!-- Whole Wheat Flour -->
               <tr class="hover:bg-amber-50/50 transition-colors">
                 <td class="p-3 sm:p-4 flex items-center gap-2">
                   <span class="w-2.5 h-2.5 rounded-full bg-amber-800"></span>
@@ -243,7 +231,6 @@
                   <span id="wholeWheatGrams">0</span> g
                 </td>
               </tr>
-              <!-- Water with 20g deduction -->
               <tr class="hover:bg-amber-50/50 transition-colors bg-blue-50/20">
                 <td class="p-3 sm:p-4">
                   <div class="flex items-center gap-2">
@@ -251,17 +238,16 @@
                     <span data-i18n="ingWater">水量 (Water)</span>
                   </div>
                   <span class="text-[11px] text-blue-700 font-semibold block mt-0.5 ml-4" data-i18n="waterDeductionNote">
-                    (計出的水量 - 20g 手沾水扣減)
+                    (含酸種與主麵粉全計 - 20g 手沾水扣減)
                   </span>
                 </td>
                 <td class="p-3 sm:p-4 text-center font-semibold text-blue-800">
-                  <span id="waterTablePercent">65.0%</span>
+                  <span id="waterTablePercent">70.0%</span>
                 </td>
                 <td class="p-3 sm:p-4 text-right font-black text-blue-900 text-base">
                   <span id="waterGrams">0</span> g
                 </td>
               </tr>
-              <!-- Salt -->
               <tr class="hover:bg-amber-50/50 transition-colors">
                 <td class="p-3 sm:p-4 flex items-center gap-2">
                   <span class="w-2.5 h-2.5 rounded-full bg-stone-400"></span>
@@ -275,8 +261,8 @@
             </tbody>
           </table>
 
-          <!-- Softening Ingredients Collapsible Section -->
-          <div id="softenerSection" class="hidden border-t-2 border-dashed border-amber-300 bg-amber-50/80 p-4 transition-all">
+          <!--Softening Ingredients Collapsible Section-->
+          <div class="hidden border-t-2 border-dashed border-amber-300 bg-amber-50/80 p-4 transition-all" id="softenerSection">
             <div class="text-xs font-bold text-amber-900 uppercase tracking-wider mb-2 flex items-center gap-1.5" data-i18n="softenerHeader">
               <i class="fa-solid fa-wand-magic-sparkles text-amber-600"></i>
               軟化口感選配成分 (軟熟模式已啟用)
@@ -305,7 +291,7 @@
             </div>
           </div>
 
-          <!-- Total Dough Weight Summary -->
+          <!--Total Dough Weight Summary-->
           <div class="bg-amber-950 text-amber-100 p-4 sm:p-5 flex justify-between items-center">
             <div class="flex items-center gap-2">
               <i class="fa-solid fa-weight-hanging text-amber-400 text-xl"></i>
@@ -318,88 +304,67 @@
         </div>
       </section>
 
-      <!-- Copy Button -->
-      <button 
-        id="copyBtn"
-        onclick="copyRecipe()"
-        class="w-full bg-amber-800 hover:bg-amber-900 active:scale-[0.99] text-amber-50 font-bold py-3.5 px-6 rounded-2xl shadow-lg transition-all flex items-center justify-center gap-3 text-base"
-      >
+      <!--Copy Button-->
+      <button class="w-full bg-amber-800 hover:bg-amber-900 active:scale-[0.99] text-amber-50 font-bold py-3.5 px-6 rounded-2xl shadow-lg transition-all flex items-center justify-center gap-3 text-base" id="copyBtn" onclick="copyRecipe()" type="button">
         <i class="fa-solid fa-copy"></i>
-        <span id="copyBtnText" data-i18n="copyBtnText">一鍵複製完整配方至剪貼簿</span>
+        <span data-i18n="copyBtnText" id="copyBtnText">一鍵複製完整配方至剪貼簿</span>
       </button>
 
-      <!-- Baking Guide Section -->
+      <!--Baking Guide Section-->
       <section class="bg-stone-100/90 rounded-2xl p-5 md:p-6 border border-stone-200/80 space-y-4">
-        
+
         <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 border-b border-stone-300/80 pb-3">
           <h3 class="text-lg font-bold text-stone-900 flex items-center gap-2">
             <i class="fa-solid fa-fire-burner text-amber-700"></i>
             <span data-i18n="bakingGuideTitle">烘焙指南與步驟</span>
           </h3>
 
-          <!-- Method Selector Buttons (4 Options) -->
+          <!--Method Selector Buttons (5 Options)-->
           <div class="flex flex-wrap items-center bg-amber-200/50 p-1 rounded-xl border border-amber-300/60 gap-1">
-            <button 
-              id="methodDutchBtn"
-              onclick="setBakingMethod('dutch')"
-              class="px-3 py-1.5 rounded-lg text-xs font-bold transition-all bg-amber-800 text-amber-50 shadow"
-              data-i18n="methodDutch"
-            >
+            <button class="px-3 py-1.5 rounded-lg text-xs font-bold transition-all bg-amber-800 text-amber-50 shadow" data-i18n="methodDutch" id="methodDutchBtn" onclick="setBakingMethod('dutch')" type="button">
               鑄鐵鍋 (Dutch Oven)
             </button>
-            <button 
-              id="methodStoneBtn"
-              onclick="setBakingMethod('stone')"
-              class="px-3 py-1.5 rounded-lg text-xs font-bold transition-all text-amber-900 hover:bg-amber-200/60"
-              data-i18n="methodStone"
-            >
+            <button class="px-3 py-1.5 rounded-lg text-xs font-bold transition-all text-amber-900 hover:bg-amber-200/60" data-i18n="methodStone" id="methodStoneBtn" onclick="setBakingMethod('stone')" type="button">
               披薩石板加鍋蓋
             </button>
-            <button 
-              id="methodAirFryerBtn"
-              onclick="setBakingMethod('airfryer')"
-              class="px-3 py-1.5 rounded-lg text-xs font-bold transition-all text-amber-900 hover:bg-amber-200/60"
-              data-i18n="methodAirFryer"
-            >
+            <button class="px-3 py-1.5 rounded-lg text-xs font-bold transition-all text-amber-900 hover:bg-amber-200/60" data-i18n="methodSteamStone" id="methodSteamStoneBtn" onclick="setBakingMethod('steamstone')" type="button">
+              石板加蒸氣石
+            </button>
+            <button class="px-3 py-1.5 rounded-lg text-xs font-bold transition-all text-amber-900 hover:bg-amber-200/60" data-i18n="methodAirFryer" id="methodAirFryerBtn" onclick="setBakingMethod('airfryer')" type="button">
               空氣炸鍋
             </button>
-            <button 
-              id="methodBreadMachineBtn"
-              onclick="setBakingMethod('breadmachine')"
-              class="px-3 py-1.5 rounded-lg text-xs font-bold transition-all text-amber-900 hover:bg-amber-200/60"
-              data-i18n="methodBreadMachine"
-            >
+            <button class="px-3 py-1.5 rounded-lg text-xs font-bold transition-all text-amber-900 hover:bg-amber-200/60" data-i18n="methodBreadMachine" id="methodBreadMachineBtn" onclick="setBakingMethod('breadmachine')" type="button">
               麵包機
             </button>
           </div>
         </div>
 
-        <!-- Step-by-Step Instructions -->
+        <!--Step-by-Step Instructions-->
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
-          
+
           <div class="bg-white p-4 rounded-xl border border-stone-200 shadow-sm space-y-1">
-            <h4 id="step1Title" class="font-bold text-amber-900 flex items-center gap-2">
+            <h4 class="font-bold text-amber-900 flex items-center gap-2" id="step1Title">
               1. 高溫預熱 鑄鐵鍋
             </h4>
-            <p id="step1Desc" class="text-stone-600 text-xs leading-relaxed">
+            <p class="text-stone-600 text-xs leading-relaxed" id="step1Desc">
               將鑄鐵鍋（連同鍋蓋）放入烤箱中，以 <strong>230°C - 240°C (450°F)</strong> 預熱至少 45 分鐘，確保鍋身蓄足熱量。
             </p>
           </div>
 
           <div class="bg-white p-4 rounded-xl border border-stone-200 shadow-sm space-y-1">
-            <h4 id="step2Title" class="font-bold text-amber-900 flex items-center gap-2">
+            <h4 class="font-bold text-amber-900 flex items-center gap-2" id="step2Title">
               2. 蒸氣烘焙 (蓋鍋蓋)
             </h4>
-            <p id="step2Desc" class="text-stone-600 text-xs leading-relaxed">
+            <p class="text-stone-600 text-xs leading-relaxed" id="step2Desc">
               割花後將麵糰連同烘焙紙放入熱鍋內，蓋緊鍋蓋以 <strong>230°C</strong> 烘焙 20 分鐘，利用蒸汽促使麵糰迅速膨脹。
             </p>
           </div>
 
           <div class="bg-white p-4 rounded-xl border border-stone-200 shadow-sm space-y-1">
-            <h4 id="step3Title" class="font-bold text-amber-900 flex items-center gap-2">
+            <h4 class="font-bold text-amber-900 flex items-center gap-2" id="step3Title">
               3. 上色與開蓋烘烤
             </h4>
-            <p id="step3Desc" class="text-stone-600 text-xs leading-relaxed">
+            <p class="text-stone-600 text-xs leading-relaxed" id="step3Desc">
               小心取下鍋蓋，將烤箱溫度降至 <strong>200°C - 210°C</strong>，繼續烘烤 15-20 分鐘，直至麵包呈現金黃酥脆的烤色。
             </p>
           </div>
@@ -419,23 +384,40 @@
 
     </div>
 
-    <!-- Footer -->
+    <!--Footer-->
     <footer class="bg-stone-200/60 p-4 text-center text-stone-500 text-xs font-semibold border-t border-stone-200">
       Sourdough Artisan Recipe Builder • Built for Home Bakers
     </footer>
 
   </main>
 
-  <!-- JavaScript Logic -->
-  <script>
-    // Internationalization (i18n) Dictionaries
+</div>
+
+<!--Embedded Script Logic for Blogspot-->
+<script>
+  (function() {
+    const flourPresets = [200, 300, 400, 500, 600, 750, 800, 1000, 1200, 1500];
+    const starterPctOptions = [20, 25, 30, 35, 40, 45, 50];
+    const starterRatioOptions = [1, 2, 3, 4];
+
+    let currentLang = 'zh';
+    let currentMethod = 'dutch';
+
+    const DEG = '\u00b0';
+    const ICON_BREAD = '\ud83c\udf5e';
+    const ICON_SPARKLES = '\u2728';
+    const ICON_SCALE = '\u2696\ufe0f';
+    const ICON_FIRE = '\ud83d\udd25';
+
     const i18n = {
       zh: {
         appSubtitleHeader: "ARTISAN BREAD UTILITY",
         appTitle: "酸種麵包配方計算器",
         appSubtitle: "黃金比例 • 精準水份 • 烘焙質感提升",
-        flourInputLabel: "總麵粉量 (Total Flour)",
+        flourInputLabel: "外加總麵粉量 (Added Flour Base)",
         flourSliderLabel: "常見麵粉量選擇",
+        starterPctLabel: "酸種佔麵粉比例 (Starter %)",
+        starterRatioLabel: "酸種水粉比 (Flour : Water)",
         hydrationLabel: "水份比例 (Hydration)",
         textureSliderLabel: "麵包口感選擇 (Texture Preference)",
         textureCrusty: "硬脆 (傳統歐包)",
@@ -451,37 +433,44 @@
         ingBreadFlour: "高筋麵包麵粉 (Bread Flour)",
         ingWholeWheat: "全麥麵粉 (Whole Wheat Flour)",
         ingWater: "水量 (Water)",
-        waterDeductionNote: "(計出的水量 - 20g 手沾水扣減)",
+        waterDeductionNote: "(含酸種與主麵粉全計 - 20g 手沾水扣減)",
         ingSalt: "海鹽 / 食鹽 (Salt)",
         softenerHeader: "軟化口感選配成分 (軟熟模式已啟用)",
         ingSugar: "天然糖 / 蜂蜜 (Sugar/Honey)",
         ingOil: "植物油 / 奶油 (Oil/Butter)",
         totalDoughLabel: "麵糰預估總重量",
         copyBtnText: "一鍵複製完整配方至剪貼簿",
-        copiedBtnText: "✓ 已成功複製配方！",
+        copiedBtnText: "\u2713 已成功複製配方！",
         bakingGuideTitle: "烘焙指南與步驟",
         methodDutch: "鑄鐵鍋 (Dutch Oven)",
         methodStone: "披薩石板加鍋蓋",
+        methodSteamStone: "石板加蒸氣石",
         methodAirFryer: "空氣炸鍋",
         methodBreadMachine: "麵包機",
         step1TitleDutch: "1. 高溫預熱 鑄鐵鍋",
-        step1DescDutch: "將鑄鐵鍋（連同鍋蓋）放入烤箱中，以 <strong>230°C - 240°C (450°F)</strong> 預熱至少 45 分鐘，確保鍋身蓄足熱量。",
+        step1DescDutch: "將鑄鐵鍋（連同鍋蓋）放入烤箱中，以 <strong>230" + DEG + "C - 240" + DEG + "C (450" + DEG + "F)</strong> 預熱至少 45 分鐘，確保鍋身蓄足熱量。",
         step2TitleDutch: "2. 蒸氣烘焙 (蓋鍋蓋)",
-        step2DescDutch: "割花後將麵糰連同烘焙紙放入熱鍋內，蓋緊鍋蓋以 <strong>230°C</strong> 烘焙 20 分鐘，利用蒸汽促使麵糰迅速膨脹。",
+        step2DescDutch: "割花後將麵糰連同烘焙紙放入熱鍋內，蓋緊鍋蓋以 <strong>230" + DEG + "C</strong> 烘焙 20 分鐘，利用蒸汽促使麵糰迅速膨脹。",
         step3TitleDutch: "3. 上色與開蓋烘烤",
-        step3DescDutch: "小心取下鍋蓋，將烤箱溫度降至 <strong>200°C - 210°C</strong>，繼續烘烤 15-20 分鐘，直至麵包呈現金黃酥脆的烤色。",
+        step3DescDutch: "小心取下鍋蓋，將烤箱溫度降至 <strong>200" + DEG + "C - 210" + DEG + "C</strong>，繼續烘烤 15-20 分鐘，直至麵包呈現金黃酥脆的烤色。",
         step1TitleStone: "1. 高溫預熱 石板與金屬蓋",
-        step1DescStone: "將披薩石板置於烤箱中層，深型金屬盆（或大烘焙蓋）一併放入，以 <strong>230°C - 240°C</strong> 預熱 45 分鐘。",
+        step1DescStone: "將披薩石板置於烤箱中層，深型金屬盆（或大烘焙蓋）一併放入，以 <strong>230" + DEG + "C - 240" + DEG + "C</strong> 預熱 45 分鐘。",
         step2TitleStone: "2. 石板入爐與扣蓋蒸氣",
-        step2DescStone: "將麵糰移至熱石板上，迅速蓋上預熱好的金屬深盆扣住麵糰，以 <strong>230°C</strong> 蓋蓋烘烤 20 分鐘形成內部蒸汽。",
+        step2DescStone: "將麵糰移至熱石板上，迅速蓋上預熱好的金屬深盆扣住麵糰，以 <strong>230" + DEG + "C</strong> 蓋蓋烘烤 20 分鐘形成內部蒸汽。",
         step3TitleStone: "3. 移去深盆與烤色",
-        step3DescStone: "戴防燙手套小心移走金屬蓋，降溫至 <strong>200°C - 210°C</strong> 繼續烘烤 15-20 分鐘，使外殼達到理想厚度與金黃烤色。",
+        step3DescStone: "戴防燙手套小心移走金屬蓋，降溫至 <strong>200" + DEG + "C - 210" + DEG + "C</strong> 繼續烘烤 15-20 分鐘，使外殼達到理想厚度與金黃烤色。",
+        step1TitleSteamStone: "1. 高溫預熱 石板與蒸氣石盆",
+        step1DescSteamStone: "將披薩石板置於中層，底層放一內裝火山石/蒸氣石的金屬烤盤，以 <strong>230" + DEG + "C - 240" + DEG + "C</strong> 預熱至少 45 分鐘。",
+        step2TitleSteamStone: "2. 沸水澆石 爆發蒸汽",
+        step2DescSteamStone: "麵糰鏟入熱石板後，迅速向底層預熱好的石盆倒入 <strong>約 1 杯沸水</strong> 產生強勁蒸汽，立即關門以 <strong>230" + DEG + "C</strong> 烘烤 20 分鐘。",
+        step3TitleSteamStone: "3. 移去蒸氣盆 上色烘乾",
+        step3DescSteamStone: "小心取出蒸氣盆（釋放剩餘蒸汽），將溫度降至 <strong>200" + DEG + "C - 210" + DEG + "C</strong> 繼續烘烤 15-20 分鐘直至外皮金黃酥脆。",
         step1TitleAirFryer: "1. 高溫預熱 空氣炸鍋",
-        step1DescAirFryer: "將空氣炸鍋內鍋預熱至 <strong>200°C (390°F)</strong> 約 10-15 分鐘，確保炸鍋腔體溫度足夠。",
+        step1DescAirFryer: "將空氣炸鍋內鍋預熱至 <strong>200" + DEG + "C (390" + DEG + "F)</strong> 約 10-15 分鐘，確保炸鍋腔體溫度足夠。",
         step2TitleAirFryer: "2. 錫紙/金屬蓋 鎖水蒸氣烘焙",
-        step2DescAirFryer: "將割花麵糰放入炸鍋，上方扣蓋一個高深度錫紙碗或耐熱金屬蓋以鎖住蒸氣，以 <strong>190°C - 200°C</strong> 烘烤 20-25 分鐘。",
+        step2DescAirFryer: "將割花麵糰放入炸鍋，上方扣蓋一個高深度錫紙碗或耐熱金屬蓋以鎖住蒸氣，以 <strong>190" + DEG + "C - 200" + DEG + "C</strong> 烘烤 20-25 分鐘。",
         step3TitleAirFryer: "3. 移開遮蓋 與上色酥脆",
-        step3DescAirFryer: "取下上層錫紙/蓋子，降溫至 <strong>170°C - 180°C</strong> 繼續烘烤 15-20 分鐘，直至外皮呈現金黃褐色。",
+        step3DescAirFryer: "取下上層錫紙/蓋子，降溫至 <strong>170" + DEG + "C - 180" + DEG + "C</strong> 繼續烘烤 15-20 分鐘，直至外皮呈現金黃褐色。",
         step1TitleBreadMachine: "1. 麵包機內膽攪拌與水解",
         step1DescBreadMachine: "將材料放入麵包機內膽，執行 10-15 分鐘攪拌程序。攪拌完成後可移除攪拌刀，避免烘焙後底部留下大孔洞。",
         step2TitleBreadMachine: "2. 延長主發酵 (天然酸種)",
@@ -490,23 +479,28 @@
         step3DescBreadMachine: "手動開啟「獨立烘烤 (Bake Only)」程序，選擇深色烤色 (Dark Crust)，烘烤 <strong>35-45 分鐘</strong> 直至表面金黃熟透。",
         step4Title: "4. 出爐出鍋冷卻",
         step4Desc: "出爐後將麵包放在鐵絲網架上，<strong>完全冷卻至少 2 小時</strong> 後再切片，以確保組織穩定不黏牙。",
-        copyTitleText: "🍞 酸種麵包烘焙配方 (Sourdough Recipe)",
-        copyFlourBase: "麵粉總量",
-        copySoftenerHeader: "✨ 軟化材料 (Softening Ingredients):",
-        copyTotalWeight: "⚖️ 麵糰總重 (Total Weight)",
-        copyGuideHeaderDutch: "🔥 鑄鐵鍋烘焙步驟 (Dutch Oven Steps):",
-        copyStep1Dutch: "1. 230°C 預熱鑄鐵鍋 45 分鐘",
-        copyStep2Dutch: "2. 蓋鍋蓋 230°C 烘烤 20 分鐘",
-        copyStep3Dutch: "3. 開蓋 205°C 烘烤 15-20 分鐘上色",
-        copyGuideHeaderStone: "🔥 披薩石板加鍋蓋步驟 (Pizza Stone Steps):",
-        copyStep1Stone: "1. 230°C 預熱石板與深金屬蓋 45 分鐘",
-        copyStep2Stone: "2. 麵糰置於石板並蓋上金屬蓋 230°C 烘烤 20 分鐘",
-        copyStep3Stone: "3. 取下金屬蓋 205°C 烘烤 15-20 分鐘上色",
-        copyGuideHeaderAirFryer: "🔥 空氣炸鍋烘焙步驟 (Air Fryer Steps):",
-        copyStep1AirFryer: "1. 200°C 預熱空氣炸鍋 10-15 分鐘",
-        copyStep2AirFryer: "2. 扣上高深錫紙蓋 190°C 烘烤 20-25 分鐘",
-        copyStep3AirFryer: "3. 取下錫紙蓋 175°C 烘烤 15-20 分鐘上色",
-        copyGuideHeaderBreadMachine: "🔥 麵包機烘焙步驟 (Bread Machine Steps):",
+        copyTitleText: ICON_BREAD + " 酸種麵包烘焙配方 (Sourdough Recipe)",
+        copyFlourBase: "外加麵粉總量",
+        copyStarterPct: "酸種比例",
+        copySoftenerHeader: ICON_SPARKLES + " 軟化材料 (Softening Ingredients):",
+        copyTotalWeight: ICON_SCALE + " 麵糰預估總重 (Est. Total Weight)",
+        copyGuideHeaderDutch: ICON_FIRE + " 鑄鐵鍋烘焙步驟 (Dutch Oven Steps):",
+        copyStep1Dutch: "1. 230" + DEG + "C 預熱鑄鐵鍋 45 分鐘",
+        copyStep2Dutch: "2. 蓋鍋蓋 230" + DEG + "C 烘烤 20 分鐘",
+        copyStep3Dutch: "3. 開蓋 205" + DEG + "C 烘烤 15-20 分鐘上色",
+        copyGuideHeaderStone: ICON_FIRE + " 披薩石板加鍋蓋步驟 (Pizza Stone Steps):",
+        copyStep1Stone: "1. 230" + DEG + "C 預熱石板與深金屬蓋 45 分鐘",
+        copyStep2Stone: "2. 麵糰置於石板並蓋上金屬蓋 230" + DEG + "C 烘烤 20 分鐘",
+        copyStep3Stone: "3. 取下金屬蓋 205" + DEG + "C 烘烤 15-20 分鐘上色",
+        copyGuideHeaderSteamStone: ICON_FIRE + " 披薩石板加蒸氣石步驟 (Pizza Stone + Steam Stones):",
+        copyStep1SteamStone: "1. 230" + DEG + "C 預熱石板與底層蒸氣石盆 45 分鐘",
+        copyStep2SteamStone: "2. 麵糰鏟入石板，向石盆倒沸水產生蒸氣 230" + DEG + "C 烤 20 分鐘",
+        copyStep3SteamStone: "3. 移走水盆，205" + DEG + "C 繼續烘烤 15-20 分鐘上色",
+        copyGuideHeaderAirFryer: ICON_FIRE + " 空氣炸鍋烘焙步驟 (Air Fryer Steps):",
+        copyStep1AirFryer: "1. 200" + DEG + "C 預熱空氣炸鍋 10-15 分鐘",
+        copyStep2AirFryer: "2. 扣上高深錫紙蓋 190" + DEG + "C 烘烤 20-25 分鐘",
+        copyStep3AirFryer: "3. 取下錫紙蓋 175" + DEG + "C 烘烤 15-20 分鐘上色",
+        copyGuideHeaderBreadMachine: ICON_FIRE + " 麵包機烘焙步驟 (Bread Machine Steps):",
         copyStep1BreadMachine: "1. 麵包機攪拌 10-15 分鐘 (取下攪拌刀)",
         copyStep2BreadMachine: "2. 靜置發酵 2-4 小時至雙倍大",
         copyStep3BreadMachine: "3. 獨立烘烤模式 (Bake Only) 35-45 分鐘",
@@ -516,8 +510,10 @@
         appSubtitleHeader: "ARTISAN BREAD UTILITY",
         appTitle: "Sourdough Recipe Calculator",
         appSubtitle: "Golden Ratios • Precise Hydration • Artisan Texture",
-        flourInputLabel: "Total Flour Amount",
+        flourInputLabel: "Added Flour Base Amount",
         flourSliderLabel: "Common Flour Amounts",
+        starterPctLabel: "Starter (% of Added Flour)",
+        starterRatioLabel: "Starter Ratio (Flour : Water)",
         hydrationLabel: "Hydration Ratio",
         textureSliderLabel: "Bread Texture Preference",
         textureCrusty: "Crusty & Chewy (Traditional)",
@@ -533,37 +529,44 @@
         ingBreadFlour: "Bread Flour",
         ingWholeWheat: "Whole Wheat Flour",
         ingWater: "Water Amount",
-        waterDeductionNote: "(Calculated Water - 20g for Hand Moisture)",
+        waterDeductionNote: "(Includes total system hydration - 20g hand deduction)",
         ingSalt: "Sea Salt",
         softenerHeader: "Softening Ingredients (Soft Mode Active)",
         ingSugar: "Natural Sugar / Honey",
         ingOil: "Vegetable Oil / Butter",
         totalDoughLabel: "Est. Total Dough Weight",
         copyBtnText: "Copy Full Recipe to Clipboard",
-        copiedBtnText: "✓ Recipe Copied Successfully!",
+        copiedBtnText: "\u2713 Recipe Copied Successfully!",
         bakingGuideTitle: "Baking Guide & Instructions",
         methodDutch: "Dutch Oven",
         methodStone: "Pizza Stone + Lid",
+        methodSteamStone: "Stone + Steam Stones",
         methodAirFryer: "Air Fryer",
         methodBreadMachine: "Bread Machine",
         step1TitleDutch: "1. Pre-heat Dutch Oven",
-        step1DescDutch: "Place Dutch Oven with lid in oven and preheat at <strong>230°C - 240°C (450°F)</strong> for 45 mins.",
+        step1DescDutch: "Place Dutch Oven with lid in oven and preheat at <strong>230" + DEG + "C - 240" + DEG + "C (450" + DEG + "F)</strong> for 45 mins.",
         step2TitleDutch: "2. Steam Baking (Lidded)",
-        step2DescDutch: "Transfer scored dough into hot pot, cover tightly with lid, and bake at <strong>230°C</strong> for 20 mins.",
+        step2DescDutch: "Transfer scored dough into hot pot, cover tightly with lid, and bake at <strong>230" + DEG + "C</strong> for 20 mins.",
         step3TitleDutch: "3. Uncover for Crust Browning",
-        step3DescDutch: "Remove lid carefully, lower heat to <strong>200°C - 210°C</strong>, and bake 15-20 mins until golden brown.",
+        step3DescDutch: "Remove lid carefully, lower heat to <strong>200" + DEG + "C - 210" + DEG + "C</strong>, and bake 15-20 mins until golden brown.",
         step1TitleStone: "1. Pre-heat Stone & Dome",
-        step1DescStone: "Preheat pizza stone and inverted deep metal dome in oven at <strong>230°C - 240°C</strong> for 45 mins.",
+        step1DescStone: "Preheat pizza stone and inverted deep metal dome in oven at <strong>230" + DEG + "C - 240" + DEG + "C</strong> for 45 mins.",
         step2TitleStone: "2. Transfer & Cover for Steam",
-        step2DescStone: "Place dough on hot stone, cover tightly with preheated metal dome, and bake at <strong>230°C</strong> for 20 mins.",
+        step2DescStone: "Place dough on hot stone, cover tightly with preheated metal dome, and bake at <strong>230" + DEG + "C</strong> for 20 mins.",
         step3TitleStone: "3. Remove Dome & Brown Crust",
-        step3DescStone: "Remove metal dome, lower temperature to <strong>200°C - 210°C</strong>, and bake 15-20 mins until crisp.",
+        step3DescStone: "Remove metal dome, lower temperature to <strong>200" + DEG + "C - 210" + DEG + "C</strong>, and bake 15-20 mins until crisp.",
+        step1TitleSteamStone: "1. Pre-heat Stone & Steam Tray",
+        step1DescSteamStone: "Place pizza stone on middle rack and a tray with lava/steam stones on bottom rack. Preheat at <strong>230" + DEG + "C - 240" + DEG + "C</strong> for 45 mins.",
+        step2TitleSteamStone: "2. Pour Boiling Water for Steam",
+        step2DescSteamStone: "Slide dough onto hot stone, pour <strong>1 cup of boiling water</strong> onto steam stones, close door, and bake at <strong>230" + DEG + "C</strong> for 20 mins.",
+        step3TitleSteamStone: "3. Remove Water Tray & Crisp",
+        step3DescSteamStone: "Remove water tray to vent remaining steam, lower heat to <strong>200" + DEG + "C - 210" + DEG + "C</strong>, and bake 15-20 mins until golden.",
         step1TitleAirFryer: "1. Pre-heat Air Fryer",
-        step1DescAirFryer: "Preheat air fryer basket at <strong>200°C (390°F)</strong> for 10-15 mins.",
+        step1DescAirFryer: "Preheat air fryer basket at <strong>200" + DEG + "C (390" + DEG + "F)</strong> for 10-15 mins.",
         step2TitleAirFryer: "2. Domed Foil Steam Bake",
-        step2DescAirFryer: "Place scored dough inside and cover top with a domed foil bowl to trap steam; bake at <strong>190°C - 200°C</strong> for 20-25 mins.",
+        step2DescAirFryer: "Place scored dough inside and cover top with a domed foil bowl to trap steam; bake at <strong>190" + DEG + "C - 200" + DEG + "C</strong> for 20-25 mins.",
         step3TitleAirFryer: "3. Remove Foil & Crisp",
-        step3DescAirFryer: "Remove foil cover, reduce temperature to <strong>170°C - 180°C</strong>, and bake 15-20 mins until crust is golden.",
+        step3DescAirFryer: "Remove foil cover, reduce temperature to <strong>170" + DEG + "C - 180" + DEG + "C</strong>, and bake 15-20 mins until crust is golden.",
         step1TitleBreadMachine: "1. Knead & Remove Paddle",
         step1DescBreadMachine: "Mix ingredients using a 10-15 min knead cycle. Remove paddle afterwards to avoid a large bottom hole.",
         step2TitleBreadMachine: "2. Extended Fermentation",
@@ -572,331 +575,273 @@
         step3DescBreadMachine: "Manually run the 'Bake Only' program on Dark Crust setting for <strong>35-45 mins</strong> until fully baked.",
         step4Title: "4. Cool Down",
         step4Desc: "Cool on a wire rack for <strong>at least 2 hours</strong> before slicing to allow internal crumb structure to set.",
-        copyTitleText: "🍞 Sourdough Bread Recipe",
-        copyFlourBase: "Flour Base",
-        copySoftenerHeader: "✨ Softening Ingredients:",
-        copyTotalWeight: "⚖️ Est. Total Dough Weight",
-        copyGuideHeaderDutch: "🔥 Dutch Oven Baking Instructions:",
-        copyStep1Dutch: "1. Preheat Dutch Oven at 230°C for 45 mins",
-        copyStep2Dutch: "2. Bake with lid on at 230°C for 20 mins",
-        copyStep3Dutch: "3. Remove lid and bake at 205°C for 15-20 mins",
-        copyGuideHeaderStone: "🔥 Pizza Stone + Lid Baking Instructions:",
-        copyStep1Stone: "1. Preheat stone & dome cover at 230°C for 45 mins",
-        copyStep2Stone: "2. Place dough on stone and cover; bake at 230°C for 20 mins",
-        copyStep3Stone: "3. Remove cover and bake at 205°C for 15-20 mins",
-        copyGuideHeaderAirFryer: "🔥 Air Fryer Baking Instructions:",
-        copyStep1AirFryer: "1. Preheat air fryer at 200°C for 10-15 mins",
-        copyStep2AirFryer: "2. Bake covered with foil dome at 190°C for 20-25 mins",
-        copyStep3AirFryer: "3. Remove foil cover and bake at 175°C for 15-20 mins",
-        copyGuideHeaderBreadMachine: "🔥 Bread Machine Baking Instructions:",
-        copyStep1BreadMachine: "1. Mix 10-15 mins and remove paddle",
-        copyStep2BreadMachine: "2. Ferment for 2-4 hours until doubled",
-        copyStep3BreadMachine: "3. Bake Only cycle for 35-45 mins",
-        copyStep4: "4. Cool completely for at least 2 hours before slicing"
+        copyTitleText: ICON_BREAD + " Sourdough Bread Recipe",
+        copyFlourBase: "Added Flour Base",
+        copyStarterPct: "Starter %",
+        copySoftenerHeader: ICON_SPARKLES + " Softening Ingredients:",
+        copyTotalWeight: ICON_SCALE + " Est. Total Dough Weight",
+        copyGuideHeaderDutch: ICON_FIRE + " Dutch Oven Baking Instructions:",
+        copyStep1Dutch: "1. Preheat Dutch Oven at 230" + DEG + "C for 45 mins",
+        copyStep2Dutch: "2. Bake with lid on at 230" + DEG + "C for 20 mins",
+        copyStep3Dutch: "3. Remove lid and bake at 205" + DEG + "C for 15-20 mins",
+        copyGuideHeaderStone: ICON_FIRE + " Pizza Stone + Lid Baking Instructions:",
+        copyStep1Stone: "1. Preheat stone & dome cover at 230" + DEG + "C for 45 mins",
+        copyStep2Stone: "2. Place dough on stone and cover; bake at 230" + DEG + "C for 20 mins",
+        copyStep3Stone: "3. Remove cover and bake at 205" + DEG + "C for 15-20 mins",
+        copyGuideHeaderSteamStone: ICON_FIRE + " Pizza Stone + Steam Stones Instructions:",
+        copyStep1SteamStone: "1. Preheat stone and bottom steam tray at 230" + DEG + "C for 45 mins",
+        copyStep2SteamStone: "2. Slide dough onto stone, pour boiling water onto stones & bake 230" + DEG + "C for 20 mins",
+        copyStep3SteamStone: "3. Remove tray and bake at 205" + DEG + "C for 15-20 mins",
+        copyGuideHeaderAirFryer: ICON_FIRE + " Air Fryer Baking Instructions:",
+        copyStep1AirFryer: "1. Preheat air fryer at 200" + DEG + "C for 10-15 mins",
+        copyStep2AirFryer: "2. Cover with foil dome & bake at 190" + DEG + "C for 20-25 mins",
+        copyStep3AirFryer: "3. Remove foil dome & bake at 175" + DEG + "C for 15-20 mins",
+        copyGuideHeaderBreadMachine: ICON_FIRE + " Bread Machine Baking Instructions:",
+        copyStep1BreadMachine: "1. Knead for 10-15 mins (remove paddle)",
+        copyStep2BreadMachine: "2. Bulk ferment for 2-4 hours until doubled",
+        copyStep3BreadMachine: "3. Run Bake Only cycle for 35-45 mins",
+        copyStep4: "4. Cool at least 2 hours before slicing"
       }
     };
 
-    // State Variables
-    let currentLang = 'zh';
-    let includeSofteners = false; // Default: 0 = Crusty (Hard), 1 = Soft
-    let bakingMethod = 'dutch'; // 'dutch', 'stone', 'airfryer', or 'breadmachine'
+    function decodeEntities(str) {
+      if (!str || str.indexOf('&') === -1) return str;
+      const textarea = document.createElement('textarea');
+      let current = String(str);
+      // Decode up to 2 passes in case Blogger double-encoded entities
+      for (let i = 0; i < 2; i++) {
+        textarea.innerHTML = current;
+        const next = textarea.value;
+        if (next === current) break;
+        current = next;
+      }
+      return current;
+    }
 
-    // Baker's Ratios (%)
-    const RATIOS = {
-      starter: 0.25,
-      breadFlour: 0.75,
-      wholeWheat: 0.25,
-      salt: 0.02,
-      sugar: 0.075,
-      oil: 0.05
+    function getStarterPercentage() {
+      const slider = document.getElementById('starterPctSlider');
+      const idx = slider ? parseInt(slider.value, 10) : 1;
+      return starterPctOptions[Math.max(0, Math.min(starterPctOptions.length - 1, idx || 0))];
+    }
+
+    function getStarterWaterRatio() {
+      const slider = document.getElementById('starterRatioSlider');
+      const idx = slider ? parseInt(slider.value, 10) : 0;
+      return starterRatioOptions[Math.max(0, Math.min(starterRatioOptions.length - 1, idx || 0))];
+    }
+
+    window.syncFlourFromInput = function() {
+      const val = parseFloat(document.getElementById('flourInput').value);
+      const cleanVal = isNaN(val) || val < 0 ? 0 : val;
+      document.getElementById('flourSliderDisplay').textContent = cleanVal + 'g';
+      calculateRecipe();
     };
 
-    const FLOUR_PRESETS = [200, 300, 400, 500, 700, 800, 900, 1000, 1250, 1500];
+    window.syncFlourFromSlider = function(sliderVal) {
+      const idx = parseInt(sliderVal, 10);
+      const grams = flourPresets[idx] || 500;
+      document.getElementById('flourInput').value = grams;
+      document.getElementById('flourSliderDisplay').textContent = grams + 'g';
+      calculateRecipe();
+    };
 
-    // DOM Element Selector Helper
-    function getElements() {
-      return {
-        flourInput: document.getElementById('flourInput'),
-        flourSlider: document.getElementById('flourSlider'),
-        flourSliderDisplay: document.getElementById('flourSliderDisplay'),
-        waterSlider: document.getElementById('waterSlider'),
-        waterPercentDisplay: document.getElementById('waterPercentDisplay'),
-        waterTablePercent: document.getElementById('waterTablePercent'),
-        textureSlider: document.getElementById('textureSlider'),
-        textureDisplay: document.getElementById('textureDisplay'),
-        starterGrams: document.getElementById('starterGrams'),
-        breadFlourGrams: document.getElementById('breadFlourGrams'),
-        wholeWheatGrams: document.getElementById('wholeWheatGrams'),
-        waterGrams: document.getElementById('waterGrams'),
-        saltGrams: document.getElementById('saltGrams'),
-        sugarGrams: document.getElementById('sugarGrams'),
-        oilGrams: document.getElementById('oilGrams'),
-        totalDoughWeight: document.getElementById('totalDoughWeight'),
-        softenerSection: document.getElementById('softenerSection'),
-        step1Title: document.getElementById('step1Title'),
-        step1Desc: document.getElementById('step1Desc'),
-        step2Title: document.getElementById('step2Title'),
-        step2Desc: document.getElementById('step2Desc'),
-        step3Title: document.getElementById('step3Title'),
-        step3Desc: document.getElementById('step3Desc'),
-        methodDutchBtn: document.getElementById('methodDutchBtn'),
-        methodStoneBtn: document.getElementById('methodStoneBtn'),
-        methodAirFryerBtn: document.getElementById('methodAirFryerBtn'),
-        methodBreadMachineBtn: document.getElementById('methodBreadMachineBtn')
-      };
-    }
+    window.updateStarterRatioFromSlider = function(sliderVal) {
+      const idx = parseInt(sliderVal, 10);
+      const ratio = starterRatioOptions[idx] || 1;
+      document.getElementById('starterRatioDisplay').textContent = '1:' + ratio;
+      calculateRecipe();
+    };
 
-    function setBakingMethod(method) {
-      bakingMethod = method;
-      const els = getElements();
-
-      const activeClass = "px-3 py-1.5 rounded-lg text-xs font-bold transition-all bg-amber-800 text-amber-50 shadow";
-      const inactiveClass = "px-3 py-1.5 rounded-lg text-xs font-bold transition-all text-amber-900 hover:bg-amber-200/60";
-
-      if (els.methodDutchBtn) els.methodDutchBtn.className = method === 'dutch' ? activeClass : inactiveClass;
-      if (els.methodStoneBtn) els.methodStoneBtn.className = method === 'stone' ? activeClass : inactiveClass;
-      if (els.methodAirFryerBtn) els.methodAirFryerBtn.className = method === 'airfryer' ? activeClass : inactiveClass;
-      if (els.methodBreadMachineBtn) els.methodBreadMachineBtn.className = method === 'breadmachine' ? activeClass : inactiveClass;
-
-      updateBakingMethodText();
-    }
-
-    function updateBakingMethodText() {
-      const els = getElements();
-      const dict = i18n[currentLang];
-
-      if (bakingMethod === 'dutch') {
-        if (els.step1Title) els.step1Title.innerHTML = dict.step1TitleDutch;
-        if (els.step1Desc) els.step1Desc.innerHTML = dict.step1DescDutch;
-        if (els.step2Title) els.step2Title.innerHTML = dict.step2TitleDutch;
-        if (els.step2Desc) els.step2Desc.innerHTML = dict.step2DescDutch;
-        if (els.step3Title) els.step3Title.innerHTML = dict.step3TitleDutch;
-        if (els.step3Desc) els.step3Desc.innerHTML = dict.step3DescDutch;
-      } else if (bakingMethod === 'stone') {
-        if (els.step1Title) els.step1Title.innerHTML = dict.step1TitleStone;
-        if (els.step1Desc) els.step1Desc.innerHTML = dict.step1DescStone;
-        if (els.step2Title) els.step2Title.innerHTML = dict.step2TitleStone;
-        if (els.step2Desc) els.step2Desc.innerHTML = dict.step2DescStone;
-        if (els.step3Title) els.step3Title.innerHTML = dict.step3TitleStone;
-        if (els.step3Desc) els.step3Desc.innerHTML = dict.step3DescStone;
-      } else if (bakingMethod === 'airfryer') {
-        if (els.step1Title) els.step1Title.innerHTML = dict.step1TitleAirFryer;
-        if (els.step1Desc) els.step1Desc.innerHTML = dict.step1DescAirFryer;
-        if (els.step2Title) els.step2Title.innerHTML = dict.step2TitleAirFryer;
-        if (els.step2Desc) els.step2Desc.innerHTML = dict.step2DescAirFryer;
-        if (els.step3Title) els.step3Title.innerHTML = dict.step3TitleAirFryer;
-        if (els.step3Desc) els.step3Desc.innerHTML = dict.step3DescAirFryer;
-      } else if (bakingMethod === 'breadmachine') {
-        if (els.step1Title) els.step1Title.innerHTML = dict.step1TitleBreadMachine;
-        if (els.step1Desc) els.step1Desc.innerHTML = dict.step1DescBreadMachine;
-        if (els.step2Title) els.step2Title.innerHTML = dict.step2TitleBreadMachine;
-        if (els.step2Desc) els.step2Desc.innerHTML = dict.step2DescBreadMachine;
-        if (els.step3Title) els.step3Title.innerHTML = dict.step3TitleBreadMachine;
-        if (els.step3Desc) els.step3Desc.innerHTML = dict.step3DescBreadMachine;
-      }
-    }
-
-    function setLanguage(lang) {
-      currentLang = lang;
-      
-      const langZhBtn = document.getElementById('langZhBtn');
-      const langEnBtn = document.getElementById('langEnBtn');
-      
-      if (lang === 'zh') {
-        langZhBtn.className = "px-3 py-1 rounded-lg transition-all text-amber-100 bg-amber-700/80 shadow";
-        langEnBtn.className = "px-3 py-1 rounded-lg transition-all text-amber-300/70 hover:text-amber-100";
+    window.updateTextureFromSlider = function(sliderVal) {
+      const isSoft = parseInt(sliderVal, 10) === 1;
+      const softenerSection = document.getElementById('softenerSection');
+      const textureDisplay = document.getElementById('textureDisplay');
+      if (isSoft) {
+        softenerSection.classList.remove('hidden');
+        textureDisplay.textContent = decodeEntities(i18n[currentLang].textureSoft);
       } else {
-        langEnBtn.className = "px-3 py-1 rounded-lg transition-all text-amber-100 bg-amber-700/80 shadow";
-        langZhBtn.className = "px-3 py-1 rounded-lg transition-all text-amber-300/70 hover:text-amber-100";
+        softenerSection.classList.add('hidden');
+        textureDisplay.textContent = decodeEntities(i18n[currentLang].textureCrusty);
       }
+      calculateRecipe();
+    };
 
-      // Translate DOM elements marked with data-i18n
-      document.querySelectorAll('[data-i18n]').forEach(el => {
-        const key = el.getAttribute('data-i18n');
-        if (i18n[lang][key]) {
-          el.innerHTML = i18n[lang][key];
+    window.setBakingMethod = function(method) {
+      currentMethod = method;
+      const methods = ['dutch', 'stone', 'steamstone', 'airfryer', 'breadmachine'];
+      methods.forEach(function(m) {
+        const btn = document.getElementById('method' + m.charAt(0).toUpperCase() + m.slice(1) + 'Btn');
+        if (!btn) return;
+        if (m === method) {
+          btn.className = 'px-3 py-1.5 rounded-lg text-xs font-bold transition-all bg-amber-800 text-amber-50 shadow';
+        } else {
+          btn.className = 'px-3 py-1.5 rounded-lg text-xs font-bold transition-all text-amber-900 hover:bg-amber-200/60';
         }
       });
 
-      const els = getElements();
-      if (els.textureSlider) {
-        updateTextureFromSlider(els.textureSlider.value);
-      }
-      updateBakingMethodText();
-      calculateRecipe();
-    }
-
-    function updateTextureFromSlider(val) {
-      const els = getElements();
       const dict = i18n[currentLang];
-      const isSoft = parseInt(val) === 1;
-      includeSofteners = isSoft;
+      const map = {
+        dutch: 'Dutch',
+        stone: 'Stone',
+        steamstone: 'SteamStone',
+        airfryer: 'AirFryer',
+        breadmachine: 'BreadMachine'
+      };
+      const suffix = map[method] || 'Dutch';
+      document.getElementById('step1Title').innerHTML = decodeEntities(dict['step1Title' + suffix]);
+      document.getElementById('step1Desc').innerHTML = decodeEntities(dict['step1Desc' + suffix]);
+      document.getElementById('step2Title').innerHTML = decodeEntities(dict['step2Title' + suffix]);
+      document.getElementById('step2Desc').innerHTML = decodeEntities(dict['step2Desc' + suffix]);
+      document.getElementById('step3Title').innerHTML = decodeEntities(dict['step3Title' + suffix]);
+      document.getElementById('step3Desc').innerHTML = decodeEntities(dict['step3Desc' + suffix]);
+    };
 
-      if (els.textureDisplay) {
-        els.textureDisplay.textContent = isSoft ? dict.textureSoft : dict.textureCrusty;
+    window.setLanguage = function(lang) {
+      currentLang = lang;
+      const zhBtn = document.getElementById('langZhBtn');
+      const enBtn = document.getElementById('langEnBtn');
+      if (lang === 'zh') {
+        zhBtn.className = 'px-3 py-1 rounded-lg transition-all text-amber-100 bg-amber-700/80 shadow';
+        enBtn.className = 'px-3 py-1 rounded-lg transition-all text-amber-300/70 hover:text-amber-100';
+      } else {
+        enBtn.className = 'px-3 py-1 rounded-lg transition-all text-amber-100 bg-amber-700/80 shadow';
+        zhBtn.className = 'px-3 py-1 rounded-lg transition-all text-amber-300/70 hover:text-amber-100';
       }
 
-      if (els.softenerSection) {
-        if (isSoft) {
-          els.softenerSection.classList.remove('hidden');
-        } else {
-          els.softenerSection.classList.add('hidden');
+      const dict = i18n[lang];
+      document.querySelectorAll('[data-i18n]').forEach(function(el) {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) {
+          el.innerHTML = decodeEntities(dict[key]);
         }
-      }
+      });
 
-      calculateRecipe();
-    }
+      const isSoft = parseInt(document.getElementById('textureSlider').value, 10) === 1;
+      document.getElementById('textureDisplay').textContent = decodeEntities(isSoft ? dict.textureSoft : dict.textureCrusty);
+      window.setBakingMethod(currentMethod);
+    };
 
-    function syncFlourFromSlider(sliderIdx) {
-      const els = getElements();
-      if (!els.flourInput) return;
-      const val = FLOUR_PRESETS[parseInt(sliderIdx)];
-      els.flourInput.value = val;
-      if (els.flourSliderDisplay) els.flourSliderDisplay.textContent = `${val}g`;
-      calculateRecipe();
-    }
+    window.calculateRecipe = function() {
+      const flourRaw = parseFloat(document.getElementById('flourInput').value);
+      const addedFlour = isNaN(flourRaw) || flourRaw < 0 ? 0 : flourRaw;
 
-    function syncFlourFromInput() {
-      const els = getElements();
-      if (!els.flourInput || !els.flourSlider) return;
-      const currentVal = parseFloat(els.flourInput.value) || 0;
+      const starterPct = getStarterPercentage();
+      const hydrationPct = parseFloat(document.getElementById('waterSlider').value) || 70;
+      const ratioWater = getStarterWaterRatio();
+      const isSoft = parseInt(document.getElementById('textureSlider').value, 10) === 1;
 
-      let closestIdx = 0;
-      let minDiff = Math.abs(currentVal - FLOUR_PRESETS[0]);
+      document.getElementById('starterPctDisplay').textContent = starterPct + '%';
+      document.getElementById('starterTablePercent').textContent = starterPct.toFixed(1) + '%';
+      document.getElementById('waterPercentDisplay').textContent = hydrationPct + '%';
+      document.getElementById('waterTablePercent').textContent = hydrationPct.toFixed(1) + '%';
 
-      for (let i = 1; i < FLOUR_PRESETS.length; i++) {
-        const diff = Math.abs(currentVal - FLOUR_PRESETS[i]);
-        if (diff < minDiff) {
-          minDiff = diff;
-          closestIdx = i;
-        }
-      }
+      const starterGrams = addedFlour * (starterPct / 100);
+      const starterFlour = starterGrams / (1 + ratioWater);
+      const starterWater = starterGrams - starterFlour;
 
-      els.flourSlider.value = closestIdx;
-      if (els.flourSliderDisplay) els.flourSliderDisplay.textContent = `${currentVal}g`;
-      calculateRecipe();
-    }
+      const totalSystemFlour = addedFlour + starterFlour;
+      const breadFlourGrams = addedFlour * 0.75;
+      const wholeWheatGrams = addedFlour * 0.25;
 
-    function calculateRecipe() {
-      const els = getElements();
-      if (!els.flourInput || !els.waterSlider) return;
+      const targetTotalWater = totalSystemFlour * (hydrationPct / 100);
+      const rawAddedWater = Math.max(0, targetTotalWater - starterWater);
+      const waterGrams = Math.max(0, rawAddedWater - 20);
 
-      const flour = Math.max(0, parseFloat(els.flourInput.value) || 0);
-      const hydration = parseFloat(els.waterSlider.value) || 65;
+      const saltGrams = addedFlour * 0.02;
+      const sugarGrams = isSoft ? addedFlour * 0.075 : 0;
+      const oilGrams = isSoft ? addedFlour * 0.05 : 0;
 
-      if (els.waterPercentDisplay) els.waterPercentDisplay.textContent = `${hydration}%`;
-      if (els.waterTablePercent) els.waterTablePercent.textContent = `${hydration}%`;
+      const totalDoughWeight = starterGrams + breadFlourGrams + wholeWheatGrams + waterGrams + saltGrams + sugarGrams + oilGrams;
 
-      const starter = Math.round(flour * RATIOS.starter);
-      const breadFlour = Math.round(flour * RATIOS.breadFlour);
-      const wholeWheat = Math.round(flour * RATIOS.wholeWheat);
-      
-      // Calculate water with 20g hand moisture deduction
-      const rawWater = Math.round(flour * (hydration / 100));
-      const adjustedWater = Math.max(0, rawWater - 20);
-      
-      const salt = Math.round(flour * RATIOS.salt);
-      const sugar = Math.round(flour * RATIOS.sugar);
-      const oil = Math.round(flour * RATIOS.oil);
+      document.getElementById('starterGrams').textContent = Math.round(starterGrams);
+      document.getElementById('breadFlourGrams').textContent = Math.round(breadFlourGrams);
+      document.getElementById('wholeWheatGrams').textContent = Math.round(wholeWheatGrams);
+      document.getElementById('waterGrams').textContent = Math.round(waterGrams);
+      document.getElementById('saltGrams').textContent = Math.round(saltGrams * 10) / 10;
+      document.getElementById('sugarGrams').textContent = Math.round(sugarGrams * 10) / 10;
+      document.getElementById('oilGrams').textContent = Math.round(oilGrams * 10) / 10;
+      document.getElementById('totalDoughWeight').textContent = Math.round(totalDoughWeight);
+    };
 
-      if (els.starterGrams) els.starterGrams.textContent = starter;
-      if (els.breadFlourGrams) els.breadFlourGrams.textContent = breadFlour;
-      if (els.wholeWheatGrams) els.wholeWheatGrams.textContent = wholeWheat;
-      if (els.waterGrams) els.waterGrams.textContent = adjustedWater;
-      if (els.saltGrams) els.saltGrams.textContent = salt;
-      if (els.sugarGrams) els.sugarGrams.textContent = sugar;
-      if (els.oilGrams) els.oilGrams.textContent = oil;
-
-      let total = starter + breadFlour + wholeWheat + adjustedWater + salt;
-      if (includeSofteners) {
-        total += sugar + oil;
-      }
-      if (els.totalDoughWeight) els.totalDoughWeight.textContent = total;
-    }
-
-    function copyRecipe() {
-      const els = getElements();
-      const flour = els.flourInput ? els.flourInput.value : 0;
-      const waterPercent = els.waterSlider ? els.waterSlider.value : 65;
+    window.copyRecipe = function() {
       const dict = i18n[currentLang];
-      
-      let guideHeader = dict.copyGuideHeaderDutch;
-      let s1 = dict.copyStep1Dutch;
-      let s2 = dict.copyStep2Dutch;
-      let s3 = dict.copyStep3Dutch;
+      const addedFlour = document.getElementById('flourInput').value;
+      const starterPct = document.getElementById('starterPctDisplay').textContent;
+      const starterGrams = document.getElementById('starterGrams').textContent;
+      const breadFlourGrams = document.getElementById('breadFlourGrams').textContent;
+      const wholeWheatGrams = document.getElementById('wholeWheatGrams').textContent;
+      const waterGrams = document.getElementById('waterGrams').textContent;
+      const saltGrams = document.getElementById('saltGrams').textContent;
+      const isSoft = parseInt(document.getElementById('textureSlider').value, 10) === 1;
+      const sugarGrams = document.getElementById('sugarGrams').textContent;
+      const oilGrams = document.getElementById('oilGrams').textContent;
+      const totalDoughWeight = document.getElementById('totalDoughWeight').textContent;
 
-      if (bakingMethod === 'stone') {
-        guideHeader = dict.copyGuideHeaderStone;
-        s1 = dict.copyStep1Stone;
-        s2 = dict.copyStep2Stone;
-        s3 = dict.copyStep3Stone;
-      } else if (bakingMethod === 'airfryer') {
-        guideHeader = dict.copyGuideHeaderAirFryer;
-        s1 = dict.copyStep1AirFryer;
-        s2 = dict.copyStep2AirFryer;
-        s3 = dict.copyStep3AirFryer;
-      } else if (bakingMethod === 'breadmachine') {
-        guideHeader = dict.copyGuideHeaderBreadMachine;
-        s1 = dict.copyStep1BreadMachine;
-        s2 = dict.copyStep2BreadMachine;
-        s3 = dict.copyStep3BreadMachine;
+      const methodMap = {
+        dutch: 'Dutch',
+        stone: 'Stone',
+        steamstone: 'SteamStone',
+        airfryer: 'AirFryer',
+        breadmachine: 'BreadMachine'
+      };
+      const suffix = methodMap[currentMethod] || 'Dutch';
+
+      let lines = [
+        dict.copyTitleText,
+        dict.copyFlourBase + ': ' + addedFlour + 'g (' + dict.copyStarterPct + ': ' + starterPct + ')',
+        '------------------------',
+        dict.ingStarter + ' (' + starterPct + '): ' + starterGrams + 'g',
+        dict.ingBreadFlour + ' (75%): ' + breadFlourGrams + 'g',
+        dict.ingWholeWheat + ' (25%): ' + wholeWheatGrams + 'g',
+        dict.ingWater + ': ' + waterGrams + 'g',
+        dict.ingSalt + ' (2%): ' + saltGrams + 'g'
+      ];
+
+      if (isSoft) {
+        lines.push(dict.copySoftenerHeader);
+        lines.push('  • ' + dict.ingSugar + ' (7.5%): ' + sugarGrams + 'g');
+        lines.push('  • ' + dict.ingOil + ' (5%): ' + oilGrams + 'g');
       }
-      
-      let recipeText = `${dict.copyTitleText} (${dict.copyFlourBase}: ${flour}g)
-----------------------------------
-🍞 ${currentLang === 'zh' ? '酸種酵母 (25%)' : 'Sourdough Starter (25%)'}: ${els.starterGrams.textContent} g
-🌾 ${currentLang === 'zh' ? '高筋麵包麵粉 (75%)' : 'Bread Flour (75%)'}: ${els.breadFlourGrams.textContent} g
-🌾 ${currentLang === 'zh' ? '全麥麵粉 (25%)' : 'Whole Wheat Flour (25%)'}: ${els.wholeWheatGrams.textContent} g
-💧 ${currentLang === 'zh' ? '水量' : 'Water'} (${waterPercent}% - 20g): ${els.waterGrams.textContent} g
-🧂 ${currentLang === 'zh' ? '鹽 (2%)' : 'Salt (2%)'}: ${els.saltGrams.textContent} g`;
 
-      if (includeSofteners) {
-        recipeText += `
-----------------------------------
-${dict.copySoftenerHeader}
-🍯 ${currentLang === 'zh' ? '天然糖或蜂蜜 (7.5%)' : 'Natural Sugar / Honey (7.5%)'}: ${els.sugarGrams.textContent} g
-🧈 ${currentLang === 'zh' ? '油脂 (5.0%)' : 'Oil / Fat (5.0%)'}: ${els.oilGrams.textContent} g`;
+      lines.push('------------------------');
+      lines.push(dict.copyTotalWeight + ': ' + totalDoughWeight + 'g');
+      lines.push('');
+      lines.push(dict['copyGuideHeader' + suffix]);
+      lines.push(dict['copyStep1' + suffix]);
+      lines.push(dict['copyStep2' + suffix]);
+      lines.push(dict['copyStep3' + suffix]);
+      lines.push(dict.copyStep4);
+
+      const textToCopy = decodeEntities(lines.join('\n'));
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(textToCopy).catch(function() {
+          fallbackCopy(textToCopy);
+        });
+      } else {
+        fallbackCopy(textToCopy);
       }
 
-      recipeText += `
-----------------------------------
-${dict.copyTotalWeight}: ${els.totalDoughWeight.textContent} g
+      const btnLabel = document.getElementById('copyBtnText');
+      const origText = decodeEntities(dict.copyBtnText);
+      btnLabel.textContent = decodeEntities(dict.copiedBtnText);
+      setTimeout(function() {
+        btnLabel.textContent = decodeEntities(i18n[currentLang].copyBtnText) || origText;
+      }, 2000);
+    };
 
-${guideHeader}
-${s1}
-${s2}
-${s3}
-${dict.copyStep4}`;
-
-      const tempTextArea = document.createElement('textarea');
-      tempTextArea.value = recipeText;
-      document.body.appendChild(tempTextArea);
-      tempTextArea.select();
-      
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = decodeEntities(text);
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
       try {
         document.execCommand('copy');
-        const copyBtn = document.getElementById('copyBtn');
-        const copyBtnText = document.getElementById('copyBtnText');
-        const originalText = copyBtnText.textContent;
-        
-        copyBtnText.textContent = dict.copiedBtnText;
-        copyBtn.classList.replace('bg-amber-800', 'bg-green-700');
-        
-        setTimeout(() => {
-          copyBtnText.textContent = originalText;
-          copyBtn.classList.replace('bg-green-700', 'bg-amber-800');
-        }, 2000);
-      } catch (err) {
-        console.error('Copy failed:', err);
-      } finally {
-        document.body.removeChild(tempTextArea);
-      }
+      } catch (e) {}
+      document.body.removeChild(ta);
     }
 
-    // Run calculation once DOM loads
-    window.onload = function() {
-      calculateRecipe();
-    };
-  </script>
-</body>
-</html>
+    calculateRecipe();
+  })();
+</script>
